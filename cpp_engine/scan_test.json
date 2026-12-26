@@ -1,0 +1,15 @@
+﻿{
+  "root_dir": "C:/Users/Hardship4th/Downloads",
+  "worker_threads": 12,
+  "matched_files": 4,
+  "duplicates_found": 0,
+  "hash_failures": 0,
+  "skipped_errors": 0,
+  "elapsed_ms": 19,
+  "files": [
+    {"path": "C:/Users/Hardship4th/Downloads/Devesh_Resume.pdf", "ext": ".pdf", "size": 91428, "hash": "795e245c46ab5894", "duplicate": false},
+    {"path": "C:/Users/Hardship4th/Downloads/Harshwardhan_Resume.pdf", "ext": ".pdf", "size": 118340, "hash": "45b8c7c645429bbb", "duplicate": false},
+    {"path": "C:/Users/Hardship4th/Downloads/Mobile Devices/IMG-20251025-WA0028(1).jpg", "ext": ".jpg", "size": 812905, "hash": "4053dc826b263762", "duplicate": false},
+    {"path": "C:/Users/Hardship4th/Downloads/shop_Logo.png", "ext": ".png", "size": 1567878, "hash": "b1c3b0f5fe52e4f6", "duplicate": false}
+  ]
+}

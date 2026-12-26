@@ -1,3 +1,6 @@
 {
-    "cmake.sourceDirectory": "D:/01 - Harsh/Hybrid C++ & Local AI Semantic File & Receipt Organizer/file_scanner_v1"
+ "cmake.cmakePath": "C:\\Program Files\\CMake\\bin\\cmake.exe",
+  "cmake.sourceDirectory": "${workspaceFolder}/cpp_engine",
+  "cmake.buildDirectory": "${workspaceFolder}/cpp_engine/build",
+  "cmake.generator": "Ninja"
 }
